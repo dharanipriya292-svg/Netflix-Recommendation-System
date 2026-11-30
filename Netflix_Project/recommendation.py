@@ -60,4 +60,5 @@ def recommend_movies(title, num_recommendations=5):
 recommend_movies("Kota Factory")
 
 print("\nRECOMMENDATION SYSTEM COMPLETED!")
+scikit-learn
 
